@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Animal Funding</title>
+
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', sans-serif;
+        }
+
+        body {
+            background: #f3f4f6;
+            color: #333;
+            padding-top: 60px; /* Prevent content from hiding under navbar */
+        }
+
+        /* Navbar */
+        #navbar {
+            height: 60px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #1c5a20;
+            z-index: 1000;
+            padding: 0 20px;
+        }
+
+        #navbar ul {
+            list-style: none;
+            display: flex;
+        }
+
+        #navbar ul li {
+            font-size: 20px;
+            margin-right: 50px;
+            position: relative;
+        }
+
+        #navbar ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+
+        #navbar ul li::after {
+            content: '';
+            width: 0;
+            height: 3px;
+            background: rgb(85, 166, 213);
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            transition: 0.4s;
+        }
+
+        #navbar ul li:hover::after {
+            width: 100%;
+        }
+
+        #btn1 {
+            background-color: rgb(255, 185, 56);
+            height: 40px;
+            width: 120px;
+            border-radius: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+
+        #btn1:hover {
+            background-color: rgb(211, 137, 0);
+        }
+
+        #logo {
+            height: 50px;
+            width: 65px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            background: url('blackbuck2.jpg') no-repeat center center/cover;
+            height: 87vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 40px;
+            max-width: 900px;
+            position: absolute;
+            bottom: 10%;
+            text-align: center;
+        }
+
+        .overlay p {
+            font-size: 19px;
+            font-weight: bold;
+            color: #f9f9f9;
+        }
+
+        /* Gallery Section */
+        .contents {
+            background-color: #231e1e;
+            padding: 40px 0;
+        }
+
+        .galleri {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .galleri img {
+            height: 36vh;
+            width: 36vh;
+            border-radius: 7px;
+            box-shadow: 5px 5px 10px black;
+            transition: transform 0.4s ease-in-out;
+        }
+
+        .galleri img:hover {
+            transform: scale(1.2);
+        }
+
+        .gal-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .gal-info h2 {
+            color: white;
+            text-align: center;
+            width: 36vh;
+            transition: all 0.3s ease-in-out;
+        }
+
+        /* Read More Button */
+        details {
+            cursor: pointer;
+            background: #15394b;
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            width: 150px;
+            height: 40px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        summary {
+            color: #47b4e7;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        summary:hover {
+            color: #b0b4d9;
+        }
+
+        details[open] {
+            width: 36vh; 
+            background: #fce2bb;
+            padding: 10px;
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div id="navbar">
+            <img src="tiger.png" alt="Logo" id="logo">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+            <button id="btn1">Donate</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="overlay">
+            <p>Join Our Mission to Save Animals. <span style="color: aquamarine;">"Take a Virtual Tour!".</span></p>
+        </div>
+    </section>
+
+    <section class="contents">
+        <div class="galleri">
+            <img src="macaque1.jpg" alt="Macaque">
+            <img src="indian bustard1.jpg" alt="Indian Bustard">
+            <img src="blackbuck1.jpg" alt="Blackbuck">
+            <img src="bengal tiger1.jpg" alt="Bengal Tiger">
+        </div>
+
+        <div class="gal-info">
+            <h2>Macaque<br>
+                <span style="font-size: 19px; color: #bababa;">The Lion-tailed Macaque is critically endangered.</span>
+                <details>
+                    <summary>Read More</summary>
+                    <span style="font-size: 17px; color: #333;">Due to habitat loss and urbanization, their numbers are declining rapidly.</span>
+                </details>
+            </h2>
+
+            <h2>Indian Bustard<br>
+                <span style="font-size: 19px; color: #bababa;">This species is on the brink of extinction.</span>
+                <details>
+                    <summary>Read More</summary>
+                    <span style="font-size: 17px; color: #333;">Poaching, habitat destruction, and power line collisions threaten their survival.</span>
+                </details>
+            </h2>
+
+            <h2>Blackbuck<br>
+                <span style="font-size: 19px; color: #bababa;">Once widespread, now nearly threatened.</span>
+                <details>
+                    <summary>Read More</summary>
+                    <span style="font-size: 17px; color: #333;">Conservation efforts are needed to protect these graceful antelopes.</span>
+                </details>
+            </h2>
+
+            <h2>Bengal Tiger<br>
+                <span style="font-size: 19px; color: #bababa;">An iconic species facing extinction.</span>
+                <details>
+                    <summary>Read More</summary>
+                    <span style="font-size: 17px; color: #333;">Conservation programs are essential to their survival.</span>
+                </details>
+            </h2>
+        </div>
+    </section>
+
+</body>
+</html>

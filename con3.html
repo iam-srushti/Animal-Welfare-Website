@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="boxicons.min.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+   
+     <title>contact us</title>
+<style>
+     *{
+        margin: 0;
+        padding: 0;  
+    }
+    #navbar{
+            height: 60px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            margin: auto;
+            justify-content: space-between;
+            position: fixed;
+            top: 0;
+            background-color: rgb(109, 147, 54);
+            
+        }
+        
+            
+        
+        #navbar ul li{
+            list-style: none;
+            font-size: 25px;
+            display: inline-flex;
+            margin-right: 50px;
+            position: relative;
+            
+    
+        }
+        #navbar ul li::after{
+            content: '';
+            width: 0;
+            height: 3px;
+            background: rgb(9, 61, 92);
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            transition: 0.4s;
+
+        }
+        #navbar ul li:hover::after{
+            width:100%;
+            
+        }
+        a{
+            text-decoration: none;
+        }
+        #btn1{
+            background-color: orange;
+            height: 40px;
+            width: 120px;
+            border-radius: 15px;
+            font-size: 20px;
+            font-weight: bolder;
+        }
+        #logo{
+            height: 57px;
+            width: 75px;
+            cursor: pointer;
+            mix-blend-mode: color-burn;
+        }
+        a{
+            text-decoration:none ;
+            color: black;
+            font-size:25px;
+    
+            
+
+        }
+        #serch{
+            height: 50px;
+            width: 50px;
+            mix-blend-mode: color-burn;
+            
+        }
+        .contact-text{
+            height: 30vh;
+            width: 100%;
+            background-color: rgb(189, 208, 224);
+        }
+        .contact-text h2{
+            margin-top: 60px;
+            color: rgb(22, 22, 80);
+            padding-left: 70px;
+            padding-top: 40px;
+            font-size: 40px;
+        }
+        .contact-text p{
+            padding: 30px 70px 37px 70px;
+            color: rgb(13, 21, 76);
+            font-size: 18px;
+        }
+        .icons .icn{
+            height: 70px;
+            width: 70px;
+            display: inline-flex;
+            padding: 20px;
+        }
+        .icn input{
+
+        }
+    </style>
+</head>
+<body>
+    
+
+<div id="navbar">
+    <img src="logo3.png" alt="" id="logo" > 
+     
+         
+     <ul>
+   <li> <a href="#">Home</a></li>
+    <li> <a href="#">About us</a></li>
+  <li>  <a href="#">Gallery</a></li>
+   <li>  <a href="#">Contact us</a></li>
+   </ul>  
+   <a href="#"><img src="search.png" alt="" id="serch"></a>
+     
+<button id="btn1">  Donate
+ <i class="fa-regular fa-heart"></i>
+</button>
+</div>
+
+<div class="contact-text">
+    <h2>Contact Us</h2>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum fugiat perspiciatis possimus dolore harum<br>
+         maxime ab soluta animi ratione placeat? Doloremque quos voluptates nemo cupiditate esse ducimus nostrum,<br>
+          neque eaque?</p>
+</div>
+
+<div class="contact-info">
+    <p>Contact Information</p><br>
+    <pre>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium velit quia, iure obcaecati neque
+       aperiam amet debitis nesciunt, asperiores praesentium voluptates nisi non fugiat eum pariatur blanditiis 
+       similique omnis corporis.</pre>
+       <br>
+       <div class="icons">
+        <div class="icn">
+        <img src="phone-call.png" alt="img">
+        <br>
+        <p id="texx">010-221-099</p><br>
+        <p></p>
+        </div>
+        <div class="icn">
+        <img src="mail (1).png" alt="img">
+        
+        <p></p>
+        </div>
+        <div class="icn">
+        <img src="pin (1).png" alt="img"><br>
+        
+        <p></p>
+        </div>
+
+       </div>
+
+</div>
+
+</body>
+</html>

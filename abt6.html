@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Animal Funding</title>
+    <style>
+        /* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', sans-serif;
+}
+
+body {
+    background: #f3f4f6;
+    color: #333;
+}
+
+/* Navbar */
+#navbar {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    background-color: #1c5a20;
+}
+
+#navbar ul li {
+    list-style: none;
+    font-size: 20px;
+    display: inline-flex;
+    margin-right: 50px;
+    position: relative;
+}
+
+#navbar ul li::after {
+    content: '';
+    width: 0;
+    height: 3px;
+    background: rgb(85, 166, 213);
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.4s;
+}
+
+#navbar ul li:hover::after {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+a:hover {
+    color: rgb(201, 204, 205);
+}
+
+#btn1 {
+    background-color: rgb(255, 185, 56);
+    height: 40px;
+    width: 120px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#btn1:hover {
+    background-color: rgb(211, 137, 0);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    background: url('cheetah1.webp') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    text-align: center;
+}
+
+/* Info Section */
+.info {
+    background-color: rgb(52, 51, 51);
+    padding: 30px;
+}
+
+.info1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.same {
+    height: 38vh;
+    width: 38vh;
+    padding: 10px;
+    color: rgb(179, 179, 179);
+}
+
+.same h3 {
+    color: rgb(215, 247, 250);
+}
+
+/* Gorilla Image with Text Overlay */
+.gorilla-container {
+    position: relative;
+    width: 400px;
+    height: auto;
+}
+
+.gorilla-image {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.gorilla-text {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+/* Position Gorilla Image to Right */
+.protect-habitats {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.protect-habitats + .gorilla-container {
+    margin-left: auto;
+}
+
+/* Macaque Image with Hover Effect */
+.macaque-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.macaque-image {
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.macaque-image:hover {
+    transform: scale(1.2);
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <div id="navbar">
+            <img src="tiger.png" alt="" id="logo"> 
+            <ul>
+                <li> <a href="home.html">Home</a></li>
+                <li> <a href="#">About us</a></li>
+                <li> <a href="#">Gallery</a></li>
+                <li> <a href="contact.html">Contact us</a></li>
+            </ul>  
+            <a href="#"><img src="searchh.png" alt="" id="serch"></a>
+            <button id="btn1">Donate</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="overlay">
+            <h1>About Us</h1>
+            <p>Support Wildlife, Make a Difference. Join us in protecting endangered species and funding wildlife conservation projects worldwide.</p>
+        </div>
+    </section>
+
+    <section class="info">
+        <section class="info1">
+            <div class="same">
+                <h3>Work somewhere 'WILD'</h3><br>
+                <p>Imagine waking up to the sounds of roaring lions, chirping birds, or crashing ocean waves. Step out of the ordinary and into the wild—where every day is an adventure 🌊🐅.</p>
+            </div>
+
+            <div class="same">
+                <h3>Join the coolest family on earth!</h3><br>
+                <p>Welcome to a movement that’s bigger than all of us—a community of passionate changemakers dedicated to protecting wildlife, rescuing animals, and preserving nature’s beauty. 🌿✨</p>
+            </div>
+
+            <div class="same">
+                <h3>Rescue animals!</h3><br>
+                <p>Rescuing animals is more than just saving lives—it’s about protecting our planet and all creatures. Whether it’s through donations, volunteering, or education, every small effort makes a difference 🌱🐘.</p>
+            </div>
+
+            <div class="same protect-habitats">
+                <h3>Protect habitats!</h3><br>
+                <p>Protect habitats maintain biodiversity, ensure the survival of countless species, including humans. Healthy habitats provide clean air, water, food, making them fundamental for all life on Earth 🌎💚.</p>
+            </div>
+
+            <!-- Gorilla Image with Text Overlay -->
+            <div class="gorilla-container">
+                <img src="gorilla.jpg" alt="Gorilla" class="gorilla-image">
+                <div class="gorilla-text">Protect Our Wildlife</div>
+            </div>
+        </section>
+    </section>
+
+    <!-- Macaque Image with Hover Effect -->
+    <div class="macaque-container">
+        <img src="macaque2.jpg" alt="Macaque" class="macaque-image">
+    </div>
+
+</body>
+</html>

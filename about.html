@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Animal Funding</title>
+    
+    <style>
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'georgia', sans-serif;
+}
+
+body {
+    background: #f3f4f6;
+    color: #333;
+}
+
+
+
+        #navbar{
+            height: 60px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            margin: auto;
+            justify-content: space-between;
+            position: fixed;
+            top: 0px;
+             background-color:  #1c5a20;  
+            
+        }
+        
+            
+        
+        #navbar ul li{
+            list-style: none;
+            font-size: 25px;
+            display: inline-flex;
+            margin-right: 50px;
+            position: relative;
+            
+            
+    
+        }
+        #navbar ul li::after{
+            content: '';
+            width: 0;
+            height: 3px;
+            background: rgb(85, 166, 213);
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            transition: 0.4s;
+
+        }
+        #navbar ul li:hover::after{
+            width:100%;
+            
+        }
+        a{
+            text-decoration: none;
+        }
+        #btn1{
+            background-color: rgb(255, 185, 56);
+            height: 40px;
+            width: 120px;
+            border-radius: 15px;
+            font-size: 20px;
+            font-weight: bolder;
+        }
+        #btn1:hover{
+            background-color: rgb(211, 137, 0);
+        }
+        #logo{
+            height: 52px;
+            width: 65px;
+            cursor: pointer;
+            mix-blend-mode: color-burn;
+        }
+        a{
+            text-decoration:none ;
+            color: black;
+            font-size:25px;
+        }
+        a:hover{
+            color: rgb(201, 204, 205);
+        }
+         #serch{
+            max-height: 40px;
+            max-width: 40px;
+         }
+        
+
+        .hero {
+    text-align: center;
+    background: url('cheetah1.webp') no-repeat center center/cover;
+    height: 70vh;
+     display: flex;
+     /* backdrop-filter: blur(1.9px); */
+    /*flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    color: white;
+    /* position: relative; */
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    text-align: center;
+}
+/*section 2*/
+.info{
+    background-color: rgb(52, 51, 51);
+    
+}
+.info1{
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 90px;
+    
+}
+.same{
+
+    /* border: 2px solid black; */
+    /* background: rgba(255, 253, 253, 0.7); */
+    height: 38vh;
+    width: 38vh;
+    padding: 10px;
+    color: rgb(179, 179, 179);
+}
+.same h3{
+    color: rgb(215, 247, 250);
+}
+.same img{
+    max-height: 300px;
+    max-width: 330px;
+    margin-top: -55px;
+    
+}
+.same img:hover{
+    max-height: 350px;
+    max-width: 380px;
+     transition: 0.3s; 
+     cursor: pointer;
+}
+/* .same #unique{
+    margin-left: -10px;
+    display: inline-flex;
+} */
+ .info2{
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 350px;
+    padding-right: 200px;
+    padding-bottom: 40px;
+    position: relative;
+ }
+.info2 #one{
+    height: 70vh;
+    width: 50vh;
+    display: block;
+
+}
+.info2 #two{
+    height:30vh ;
+    width: 22vh;
+    position: absolute;
+    top: 67%; /* Adjust to position */
+    left: 26%;
+     transform: translate(-80%, -50%); 
+}
+.info2 #two:hover{
+    height: 36vh;
+    width: 26vh ;
+    transition: 0.3s;
+}
+.info2 #more{
+    height: 120px;
+    width: 180px;
+    background: rgba(238, 141, 56, 0.7);
+    border-radius: 12px;
+    padding: 20px;
+    position: absolute;
+    font-size: 120%;
+    color: rgb(25, 23, 23);
+    /* background: transparent; */
+    top: 83%; /* Adjust to position */
+    left: 45%;
+     transform: translate(-80%, -50%); 
+     
+     justify-items: center;
+
+    
+}
+.info2 #more:hover{
+    height:137 px;
+    width: 197px;
+    transition: 0.5s;
+}
+#more a{
+    font-size: 18px;
+    
+}
+#more a:hover{
+     color: rgb(236, 236, 37);
+    
+}
+#collab{
+    background: rgba(47, 255, 227, 0.2);
+    border-radius: 17px;
+    padding: 15px;
+    height: 580px;
+    width: 470px;
+    margin-left: 60px;
+    margin-top: -10px;
+
+}
+#collab h2{
+    color: rgb(255, 255, 130);
+    padding: 20px;
+    padding-top: 10px;
+    
+
+}
+#collab pre{
+    color: rgb(241, 241, 196);
+    /* padding-left: 70px;*/
+    padding-top: -10px; 
+    padding-right: 90px;
+    font-size: 20px;
+    padding-left: 10px;
+}
+#collab ul{
+    color: rgb(175, 255, 76);
+    padding-top: 15px;
+    padding-left: 130px;
+    padding-right: 15px;
+    
+}
+#collab #end{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 16px;
+    padding-bottom: 20px;
+}
+
+.end{
+    display: flex;
+margin-top: 140px;
+    padding-top: 70px;
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-bottom: 60px;
+    background-color: rgb(101, 129, 138);
+    
+}
+.end .one{
+    margin-right: 200px;
+    width: 80vh;
+    justify-items: right;
+}
+.one pre{
+    font-size: 30px;
+    font-weight: bolder;
+    color: black;
+    
+
+}
+.one #ned{
+    width: 200px;
+    height: 25px;
+    padding: 10px;
+}
+.one button{
+    background-color: rgb(166, 155, 231);
+    width: 120px;
+    height: 50px;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 10px;
+}
+.end .two{
+    margin-top: 12px;
+    align-items: center;
+}
+.two p{
+    font-size: 17px;
+    color: rgb(33, 17, 5);
+    font-weight: bolder;
+}
+.two label{
+    font-size: 17px;
+    color: rgb(33, 17, 5);
+    font-weight: bolder;
+    
+}
+.one .bx{
+    height: 50px;
+    width: 70px;
+    align-items: right;
+}
+.one #ned{
+    border-radius: 8px;
+    padding: 9px;
+}
+        </style>
+        </head>
+<body>
+    <header>
+        <div id="navbar">
+            <img src="tiger.png" alt="" id="logo" > 
+             
+                 
+             <ul>
+           <li> <a href="home.html">Home</a></li>
+            <li> <a href="about.html">About us</a></li>
+          <li>  <a href="gallery.html">Gallery</a></li>
+           <li>  <a href="contact.html">Contact us</a></li>
+           </ul>  
+           <a href="#"><img src="searchh.png" alt="" id="serch"></a>
+             
+     <button id="btn1">  Donate
+         <i class="fa-regular fa-heart"></i>
+     </button>
+     </div>
+
+            <!-- <div class="logo">Wildlife Haven</div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Sanctuaries</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <button class="contact-btn">Contact Us</button>
+        </nav> -->
+    </header>
+    
+
+<section class="hero">
+    <div class="overlay">
+        <h1>About Us</h1>
+        <p>Support Wildlife, Make a Difference. Join us in protecting endangered species and funding wildlife conservation projects worldwide.</p>
+    </div>
+</section>
+
+<section class="info">
+
+    <section class="info1">
+        <div class="same">
+         <h3>Work somewhere 'WILD'</h3><br>
+         <p>Imagine waking up to the sounds of roaring lions, chirping birds, or crashing ocean waves. Step out of the ordinary and into the wild—where every day is an adventure 🌊🐅.</p>
+         
+        </div>
+
+        <div class="same">
+        <h3>Join the coolest family on earth!</h3><br>
+        <p>Welcome to a movement that’s bigger than all of us—a community of passionate changemakers dedicated to protecting wildlife, rescuing animals, and preserving nature’s beauty. 🌿✨</p>
+        </div>
+
+        <div class="same">
+        <h3>Rescue animals!</h3><br>
+        <p>Rescuing animals is more than just saving lives—it’s about protecting our planet and all creatures. Whether it’s through donations, volunteering, or education, every small effort makes a difference🌱🐘.</p>
+        </div>
+
+        <div class="same">
+        <h3>Protect habitats!</h3><br>
+        <p>Protect habitats maintain biodiversity, ensure the survival of countless species, including humans. Healthy habitats provide clean air, water, food, making them fundamental for all life on Earth🌎💚.</p>
+         </div>
+
+        <div class="same">
+          <img src="macaque2.jpg" alt="img" >
+        </div>
+        </div>
+
+    </section>
+
+    <section class="info2">
+        <div>
+      <img src="snow2.jpg" alt="img1" id="one">
+      <img src="snow1.jpg" alt="img2" id="two">
+       <div id="more"><b style="font-size: 34px; color: rgb(56, 17, 92);">&nbsp;&nbsp;&nbsp;200+</b> <br> 
+    rescued species
+    <a href="gallery.html"> know more...</a></div>
+        </div>
+
+        <div id="collab">
+<h2> Partnering with Conservationists.Empowering Local Communities🌿</h2><pre>        We believe that wildlife conservation is
+  most effective when conservationists and 
+  local communities work together.Protecting 
+  endangered species and their habitats requires 
+  a collaborative approach, ensuring  that both 
+  wildlife and people can coexist harmoniously.</pre>
+          <ul><li>We work closely with wildlife researchers, scientists, and NGOs to develop effective strategies for species protection and habitat conservation.</li>
+       <li>We offer funding and training for communities to become wildlife guardians and participate in conservation projects.</li></ul>
+       <p id="end">
+        By working together, we can ensure a sustainable future for endangered species and the people who share their land. 🌍💚<br><br>
+
+📢 Join Us! Support our mission by donating, volunteering, or spreading awareness today! 🚀
+       </p>
+        </div>
+
+    </section>
+    <footer>
+    <div class="end">
+        <div class="one"><center>
+            <pre>Stay in touch</pre><br>
+             <input type="email" placeholder="Enter your email" id="ned"/>&nbsp;&nbsp;&nbsp;
+             <button>Subscribe</button>
+             <br>
+             <br>
+             
+              <a href="#"> 
+             <i class='bx bxl-twitter'></i></a>
+             <a href="#"> <i class='bx bxl-instagram' ></i></a>
+             <a href="#"> <i class='bx bxl-youtube' ></i></a>
+             <a href="#"> <i class='bx bxl-facebook-circle' ></i></a>
+               </center> 
+             
+        </div>
+        <div class="two"><center>
+              <p><img src="location.png" style="height: 40px; width: 40px;">&nbsp;&nbsp; Jim Corbett National Park, India
+              <br>
+              <label><img src="call.png" style="height: 30px; width: 30px;">&nbsp;&nbsp;Phone number : +91 9800 43010</label>
+              <br><br>
+              <label><img src="mail.png" style="height: 30px; width: 30px;">&nbsp;&nbsp;Email : wildworldsite@gmail.com</label>
+                    </div>
+                </center>
+    </div>
+
+
+
+    </footer>
+
+</section>
+</body>
+</html>

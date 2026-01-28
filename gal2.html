@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Gallery</title>
+    <style>
+        /* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Gallery Section */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+/* Individual Category Cards */
+.category {
+    background-color: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.category:hover {
+    transform: scale(1.05);
+}
+
+/* Category Images */
+.category img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Category Headings */
+.category h2 {
+    margin: 15px 0;
+    font-size: 22px;
+    color: #ffcc00;
+}
+
+/* Category Paragraphs */
+.category p {
+    font-size: 16px;
+    color: #
+}
+    </style>
+</head>
+<body>
+    <section class="gallery">
+        <div class="category">
+            <img src="wildcats.jpg" alt="Wild Cats">
+            <h2>Wild Cats</h2>
+            <p>Discover the majestic world of lions, tigers, and leopards.</p>
+            <button>Read More</button>
+        </div>
+        <div class="category">
+            <img src="elephants.jpg" alt="Elephants">
+            <h2>Elephants</h2>
+            <p>Explore the gentle giants of the wild.</p>
+            <button>Read More</button>
+        </div>
+        <div class="category">
+            <img src="reptiles.jpg" alt="Reptiles">
+            <h2>Reptiles</h2>
+            <p>Meet the fascinating world of snakes, lizards, and more.</p>
+            <button>Read More</button>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Wildlife Conservation</title>
+    <style>
+        /* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: white;
+}
+
+header {
+    background-color: #1c1c1c;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f7941d;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #f7941d;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    background: url('wildlife.jpg') no-repeat center center/cover;
+    padding: 100px 20px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+    background-color: #1c1c1c;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-images img {
+    width: 150px;
+    height: auto;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Team Section */
+.team {
+    text-align: center;
+    padding: 50px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.team-member {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.team-member img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #121212;
+}
+        </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Wildlife Hub</div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Conservation</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>Discover and Get to Know.</h1>
+        <p>We connect people to wildlife and inspire them to care about conservation.</p>
+    </section>
+    
+    <section class="about">
+        <div class="about-text">
+            <h2>Our Mission</h2>
+            <p>Our mission is to protect endangered species and promote sustainability.</p>
+        </div>
+        <div class="about-images">
+            <img src="bear.jpg" alt="">
+            <img src="blackbuck3.jpg" alt="">
+        </div>
+    </section>
+    
+    <section class="team">
+        <h2>Meet Our Team</h2>
+        <div class="team-container">
+            <div class="team-member">
+                <img src="team1.jpg" alt="Team Member">
+                <h3>John Doe</h3>
+                <p>Wildlife Researcher</p>
+            </div>
+            <div class="team-member">
+                <img src="team2.jpg" alt="Team Member">
+                <h3>Jane Smith</h3>
+                <p>Conservationist</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Wildlife Hub | All Rights Reserved</p>
+    </footer>
+</body>
+</html>

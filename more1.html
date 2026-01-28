@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read More Without JavaScript</title>
+    <style>
+       body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+.text-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Default style for details */
+details {
+    cursor: pointer;
+    background: #fff3e0;
+    padding: 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Default summary style */
+summary {
+    font-weight: bold;
+    color: #ff9800;
+    cursor: pointer;
+    outline: none;
+}
+
+summary:hover {
+    color: #e68900;
+}
+
+/* When details is open, apply styles to the div */
+details[open] {
+    background: #ffe0b2; /* Change background when expanded */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Styling the text-container when details is expanded */
+details[open] + .text-container {
+    width: 60%; /* Increase width */
+    height: auto;
+    background: #ffcc80; /* Change background color */
+    padding: 30px;
+    transition: all 0.3s ease-in-out;
+}
+
+
+    </style>
+</head>
+<body>
+
+    <div class="text-container">
+        <details>
+            <summary>Read More</summary>
+            <p>
+                Macaques are a vital part of the ecosystem, playing a crucial role in seed dispersal and maintaining forest biodiversity. However, due to deforestation and human encroachment, their populations have been declining rapidly. Many species, like the Lion-tailed Macaque, are now endangered. Conservation efforts, including habitat restoration, wildlife corridors, and awareness campaigns, are necessary to protect these primates. Funding from governments, NGOs, and individuals can significantly contribute to macaque conservation and biodiversity preservation.
+            </p>
+        </details>
+    </div>
+
+</body>
+</html>

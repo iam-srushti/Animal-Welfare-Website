@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Wildlife Funding</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f7f1;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 40px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .contact-info, .contact-form, .location {
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        .contact-info {
+            grid-column: span 2;
+            text-align: center;
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        button {
+            background: #2e7d32;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #1b5e20;
+        }
+        .location {
+            text-align: center;
+        }
+        .footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        .social-icons img {
+            width: 30px;
+            height: 30px;
+        }
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">Contact Us - Wildlife Funding</div>
+    <div class="container">
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>Support wildlife conservation by reaching out to us.</p>
+            <p><strong>Phone:</strong> +123 456 7890</p>
+            <p><strong>Email:</strong> support@wildlifefunding.com</p>
+            <p><strong>Address:</strong> 123 Wildlife St, Nature City</p>
+            <div class="social-icons">
+                <img src="https://img.icons8.com/ios-filled/50/facebook-new.png" alt="Facebook">
+                <img src="https://img.icons8.com/ios-filled/50/twitter.png" alt="Twitter">
+                <img src="https://img.icons8.com/ios-filled/50/instagram-new.png" alt="Instagram">
+            </div>
+        </div>
+        <div class="contact-form">
+            <h3>Get in Touch</h3>
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+        <div class="location">
+            <h3>Our Location</h3>
+            <p>Find us on the map below:</p>
+            <img src="https://via.placeholder.com/600x300" alt="Map Placeholder">
+        </div>
+    </div>
+    <div class="footer">&copy; 2025 Wildlife Funding. All Rights Reserved.</div>
+</body>
+</html>

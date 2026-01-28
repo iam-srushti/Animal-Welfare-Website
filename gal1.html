@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Gallery</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.hero {
+    background: url('hero-image.jpg') no-repeat center center/cover;
+    padding: 60px 20px;
+    font-size: 24px;
+}
+
+.hero span {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+}
+
+.category {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.category img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.category:hover {
+    transform: scale(1.05);
+}
+
+button {
+    background: #ffcc00;
+    color: #111;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.news {
+    margin: 40px 0;
+    padding: 20px;
+    background: #222;
+}
+
+.news-item {
+    display: inline-block;
+    width: 300px;
+    margin: 20px;
+}
+
+.news-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>Explore the Animal Kingdom</h1>
+        <p>NEW! Virtual Tour <span>Go Adventure</span> Now!</p>
+    </header>
+    
+    <section class="gallery">
+        <div class="category">
+            <img src="eleph.jpg" alt="Wild Cats">
+            <h2>Wild Cats</h2>
+            <p>Discover the majestic world of lions, tigers, and leopards.</p>
+            <button>Read More</button>
+        </div>
+        <div class="category">
+            <img src="racoon.jpg" alt="Elephants">
+            <h2>Elephants</h2>
+            <p>Explore the gentle giants of the wild.</p>
+            <button>Read More</button>
+        </div>
+        <div class="category">
+            <img src="bengal tiger3.jpg" alt="Reptiles">
+            <h2>Reptiles</h2>
+            <p>Meet the fascinating world of snakes, lizards, and more.</p>
+            <button>Read More</button>
+        </div>
+        <div class="category">
+            <img src="lion2.jpg" alt="Primates">
+            <h2>Primates</h2>
+            <p>Learn about monkeys, gorillas, and chimpanzees.</p>
+            <button>Read More</button>
+        </div>
+    </section>
+    
+    <section class="news">
+        <h2>Latest News & Events</h2>
+        <div class="news-item">
+            <img src="girr1.jpg" alt="News 1">
+            <h3>Wildlife Conservation Updates</h3>
+            <p>Stay informed about our latest animal rescue efforts.</p>
+        </div>
+        <div class="news-item">
+            <img src="extra2.jpg" alt="News 2">
+            <h3>New Species in Our Sanctuary</h3>
+            <p>Discover the new arrivals at our animal sanctuary.</p>
+        </div>
+    </section>
+</body>
+</html>
